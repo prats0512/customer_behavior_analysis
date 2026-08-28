@@ -27,7 +27,7 @@ This project analyzes customer shopping behavior using transactional retail data
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Tool | Purpose |
 |------|---------|
@@ -39,7 +39,7 @@ This project analyzes customer shopping behavior using transactional retail data
 
 ---
 
-## 🚀 Project Workflow
+## Project Workflow
 
 ### 1. Data Loading
 - Imported dataset using Pandas
@@ -77,9 +77,8 @@ Built an interactive dashboard with KPIs and filters to visualize customer behav
 
 ---
 
-## 📊 Dashboard Preview
+##  Dashboard Preview
 
-> Replace this image with your dashboard screenshot after uploading it to GitHub.
 
 ![Dashboard Preview](images/dashboard.png)
 
@@ -96,7 +95,7 @@ Built an interactive dashboard with KPIs and filters to visualize customer behav
 
 ---
 
-## 💡 Business Recommendations
+##  Business Recommendations
 
 - Increase subscriber retention through loyalty programs.
 - Target high-value customer segments with personalized marketing.
@@ -137,7 +136,7 @@ Customer-Shopping-Behavior-Analysis/
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository.
 2. Add the dataset to the `data/` folder.
@@ -149,7 +148,7 @@ Customer-Shopping-Behavior-Analysis/
 
 ---
 
-## 🎯 Skills Demonstrated
+## Skills Demonstrated
 
 - Python
 - Exploratory Data Analysis (EDA)
